@@ -4,7 +4,7 @@ One brand, five lanes: **luxury estate rentals, exotic vehicle rentals, premium 
 charters, luxury jet charters, and VIP nightlife services**. Guests pick the lanes
 they need on the Experience screen, walk through each lane's flow to curate the
 trip, and finish with one combined review, one confirmation reference, and one
-downloadable trip summary. A personal concierge (Brian Gibbs) handles every request.
+downloadable trip summary. A personal concierge handles every request.
 
 Built on the Bookit no-scroll flow system: one screen at a time, contact first,
 itemized estimates, confirmation ref + downloadable summary. No card fields
